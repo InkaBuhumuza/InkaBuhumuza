@@ -770,8 +770,8 @@ const cows = [
 
   {
     type: "pregnancy",
-    pregnancyDate: "2026-11-03",
-    estimatedDelivery: "2027-08-03", 
+    pregnancyDate: "2026-12-13",
+    estimatedDelivery: "2027-09-13", 
     status: "active",
     note: "yimwe haciye indwi zibiri tuyiguze",
   }
