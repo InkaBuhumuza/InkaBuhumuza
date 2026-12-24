@@ -758,7 +758,7 @@ const cows = [
   {
   id: 22,
   name:"-",
-  breed: "Izovyara: 03/08/2027",
+  breed: "Izovyara: 13/09/2027",
   dateOfBirth: "-",
   owner: "Pilote & Tonny",
   milkCapacity: "-",
